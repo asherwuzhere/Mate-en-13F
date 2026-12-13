@@ -48,5 +48,3 @@ This is a scheduled-service model, not a real-time trip planner. It models Muni 
 - 2023 California WAC: https://lehd.ces.census.gov/data/lodes/LODES8/ca/wac/ca_wac_S000_JT00_2023.csv.gz
 - TIGER/Line: https://www.census.gov/geographies/mapping-files/2024/geo/tiger-line-file.html
 - ACS median income: https://api.census.gov/data/2024/acs/acs5/groups/B19013.html
-
-Initial implementation developed with AI assistance. Live data validation and independent review are pending; no empirical findings are claimed.
