@@ -36,5 +36,3 @@ A coarser grouping may smooth local contrasts, while shifting boundaries may alt
 - ACS table B19001: https://api.census.gov/data/2024/acs/acs5/groups/B19001.html
 - ACS five-year data: https://www.census.gov/data/developers/data-sets/acs-5year.2024.html
 - TIGER/Line 2024: https://www.census.gov/geographies/mapping-files/2024/geo/tiger-line-file.html
-
-Initial implementation developed with AI assistance. Review and run the analysis before relying on its outputs.
