@@ -1,6 +1,6 @@
 # Asher Lieberman's Portfolio
 
-Experienced Python developer focused on automation, data analysis and AI.
+Experienced Python developer focused on automation, data analysis, geographic visualization and AI.
 
 ## Contact
 - **Email:** asherlieberman@gmail.com
@@ -17,6 +17,9 @@ This repository contains a mix of Python projects in AI, data analysis, automati
 - Game AI and small GUI tools
 
 ## Projects Overview
+
+### Geography
+- **[San Francisco Income Maps](Geography/SF%20Income%20Maps)** – compares how geographic aggregation changes the visualization of household income using Census ACS estimates and spatial statistics.
 
 ### AI
 Experiments with artificial intelligence and helper bots.
@@ -71,7 +74,7 @@ Smaller experiments and learning exercises.
 - **Real Weather Checker** – asynchronous weather fetcher using APIs.
 
 ---
-Repository: <https://github.com/asherwuzhere/projects/>
+Repository: <https://github.com/asherwuzhere/Mate-en-13F/>
 
 ---
 Feel free to explore each folder and try out the utilities. They showcase my experimentation across finance, AI, games and general Python tooling.
