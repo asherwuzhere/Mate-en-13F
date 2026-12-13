@@ -15,10 +15,12 @@ This repository contains a mix of Python projects in AI, data analysis, automati
 - Machine learning with TensorFlow
 - Local AI assistants with the Ollama
 - Game AI and small GUI tools
+- Spatial analysis, geographic visualization and transit routing
 
 ## Projects Overview
 
 ### Geography
+- **[San Francisco Transit Accessibility](Geography/SF%20Transit%20Accessibility)** – estimates scheduled Muni and walking access to employment using GTFS, Census workplace counts and time-dependent routing.
 - **[San Francisco Income Maps](Geography/SF%20Income%20Maps)** – compares how geographic aggregation changes the visualization of household income using Census ACS estimates and spatial statistics.
 
 ### AI
