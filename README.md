@@ -1,13 +1,11 @@
 # Asher Lieberman's Portfolio
 
-Experienced Python developer focused on automation, data analysis, geographic visualization and AI.
+Python dev working on financial data, AI, game bots, and geography vis.
 
 ## Contact
 - **Email:** asherlieberman@gmail.com
 - **LinkedIn:** [linkedin.com/in/asherlieberman](https://linkedin.com/in/asherlieberman)
 - **GitHub:** Main: [github.com/asherwuzhere](https://github.com/asherwuzhere) and Java/APCSA: [github.com/aslieberman](https://github.com/aslieberman)
-
-This repository contains a mix of Python projects in AI, data analysis, automation, and game development. The folders cover different areas, including finance tools and interactive bots.
 
 ## Skills Used
 - Python
@@ -18,10 +16,6 @@ This repository contains a mix of Python projects in AI, data analysis, automati
 - Spatial analysis, geographic visualization and transit routing
 
 ## Projects Overview
-
-### Geography
-- **[San Francisco Transit Accessibility](Geography/SF%20Transit%20Accessibility)** – estimates scheduled Muni and walking access to employment using GTFS, Census workplace counts and time-dependent routing.
-- **[San Francisco Income Maps](Geography/SF%20Income%20Maps)** – compares how geographic aggregation changes the visualization of household income using Census ACS estimates and spatial statistics.
 
 ### AI
 Experiments with artificial intelligence and helper bots.
@@ -56,6 +50,10 @@ Scripts that provide simple AIs for different games.
 - **Poker Assistant** – hand strength calculator.
 - **Unbeatable Tic-Tac-Toe** – solver for the classic game.
 - **Wordle Solvers** – dynamic vs. static letter weighting strategies to solve Wordle on hard-mode.
+
+### Geography
+- **[San Francisco Transit Accessibility](Geography/SF%20Transit%20Accessibility)** – estimates scheduled Muni and walking access to employment using GTFS, Census workplace counts and time-dependent routing.
+- **[San Francisco Income Maps](Geography/SF%20Income%20Maps)** – compares how geographic aggregation changes the visualization of household income using Census ACS estimates and spatial statistics.
 
 ### Misc
 Data files used by the other projects.
